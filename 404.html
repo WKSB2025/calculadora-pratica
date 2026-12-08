@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculadora Prática: calculadoras online grátis de salário, juros, IMC e mais</title>
+<meta name="description" content="Mais de 40 calculadoras grátis: salário líquido 2026, rescisão, 13º, férias, juros compostos, parcelas, IMC, loterias, obra e conversões.">
+<link rel="canonical" href="https://calculadorapratica.com.br/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Calculadora Prática">
+<meta property="og:title" content="Calculadora Prática: calculadoras online grátis de salário, juros, IMC e mais">
+<meta property="og:description" content="Mais de 40 calculadoras grátis: salário líquido 2026, rescisão, 13º, férias, juros compostos, parcelas, IMC, loterias, obra e conversões.">
+<meta property="og:url" content="https://calculadorapratica.com.br/">
+<meta property="og:locale" content="pt_BR">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: utilidade amigável e direta, clara como a editoria de gráficos de um jornal
+   IDEA: um teclado de calculadora de mesa; cada quadrado é uma tecla, o resultado aparece num visor
+   PICTURE: a grade de teclas é a imagem; dentro da calculadora, o visor escuro mostra o resultado grande
+   COLOUR and TYPE: fundo claro, azul ultramar como tom principal, teclas cinza-quente, laranja-tomate de destaque; Sora + Inter
+   LAYOUT: cabeçalho curto, filtros por categoria e busca, grade de teclas; a calculadora abre em tela própria com campos à esquerda e visor à direita */
+:root{color-scheme:light dark;--bg:light-dark(#f5f4f0,#0f1116);--panel:light-dark(#fff,#181b22);--ink:light-dark(#15171c,#eef0f5);--mute:light-dark(#5b606d,#a3a9b8);--line:light-dark(#dedbd4,#2a2e39);--key:light-dark(#ebe9e3,#20242e);--blue:light-dark(#2340d8,#8396ff);--hot:light-dark(#f2542d,#ff7a5c);--sun:light-dark(#e3a300,#f2c14e);--lcd:#13151a;--lcdi:#f4f6fb;--lcdm:#98a1b5}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.big,.glyph{font-family:Sora,Inter,sans-serif}
+.band{padding:clamp(20px,3.5vw,48px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:auto}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>try{(window.adsbygoogle=window.adsbygoogle||[]).requestNonPersonalizedAds=localStorage.getItem('cookie-consent')==='granted'?0:1}catch(e){}</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1509386464125239" crossorigin="anonymous"></script>
+</head>
+<body data-mode="path" data-calc="">
+
+<style>
+.top{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:end;justify-content:space-between;padding-bottom:0}
+.logo{display:flex;gap:12px;align-items:center;text-decoration:none;color:inherit}
+.logo svg{width:44px;height:44px;flex:none}
+.logo .bn{font-family:Sora,Inter,sans-serif;font-weight:700;font-size:clamp(26px,3.4vw,34px);line-height:1.05;margin:0;letter-spacing:-.02em}
+.tag{margin:6px 0 0;color:var(--mute);max-width:52ch}
+.search{position:relative;flex:1 1 280px;max-width:420px}
+.search input{width:100%;height:48px;border:1px solid var(--line);border-radius:12px;background:var(--panel);padding:0 14px 0 42px;font-size:16px}
+.search svg{position:absolute;left:14px;top:14px;width:20px;height:20px;color:var(--mute)}
+</style>
+<header class="band">
+ <div class="wrap top">
+  <a class="logo" href="#" aria-label="Calculadora Prática, início">
+   <svg viewBox="0 0 44 44" aria-hidden="true"><rect x="2" y="2" width="40" height="40" rx="10" fill="var(--blue)"/><rect x="9" y="9" width="26" height="9" rx="2.5" fill="#fff" opacity=".95"/><g fill="#fff" opacity=".85"><rect x="9" y="22" width="7" height="5" rx="1.5"/><rect x="18.5" y="22" width="7" height="5" rx="1.5"/><rect x="9" y="29.5" width="7" height="5" rx="1.5"/><rect x="18.5" y="29.5" width="7" height="5" rx="1.5"/></g><rect x="28" y="22" width="7" height="12.5" rx="1.5" fill="var(--hot)"/></svg>
+   <div><h1 class="bn">Calculadora Prática</h1><p class="tag">Mais de 40 calculadoras grátis para salário, dinheiro, loterias, saúde, casa, dia a dia e conversões.</p></div>
+  </a>
+  <label class="search"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M13 13l5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input id="q" type="search" placeholder="Buscar calculadora…" aria-label="Buscar calculadora" autocomplete="off"></label>
+ </div>
+</header>
+
+<style>
+.chips{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 6px;scrollbar-width:thin}
+.chip{flex:none;height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--panel);cursor:pointer;font-weight:600;font-size:15px;display:flex;gap:8px;align-items:center}
+.chip i{width:10px;height:10px;border-radius:50%;background:var(--c)}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.feat{display:flex;gap:20px;align-items:center;padding:18px 20px;margin-bottom:20px;border-radius:20px;background:var(--blue);color:#fff;text-decoration:none;box-shadow:inset 0 -6px 0 rgb(0 0 0/.18)}
+.feat:hover{filter:brightness(1.07)}
+.fk{display:grid;grid-template-columns:repeat(4,26px);gap:5px;flex:none}
+.fk i{height:22px;border-radius:6px;background:rgb(255 255 255/.18);font:600 13px/22px Sora,sans-serif;text-align:center;font-style:normal}
+.fk .o{background:rgb(255 255 255/.32)}.fk .q{background:var(--hot)}
+.feat b{display:block;font:600 clamp(20px,2.4vw,26px)/1.15 Sora,Inter,sans-serif}
+.feat small{display:block;opacity:.85;font-size:15px;margin-top:4px;max-width:60ch}
+.feat em{margin-left:auto;font-style:normal;font-weight:600;background:#fff;color:var(--blue);border-radius:12px;padding:10px 18px;flex:none}
+@media(max-width:600px){.fk{display:none}.feat em{display:none}}
+.grp{margin-top:30px}
+.grp h2{font-size:22px;margin:0 0 4px;display:flex;align-items:center;gap:10px}
+.grp h2 i{width:14px;height:14px;border-radius:4px;background:var(--c)}
+.grp>p{margin:0 0 14px;color:var(--mute);font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:14px}
+.tile{aspect-ratio:1;display:flex;flex-direction:column;justify-content:space-between;padding:16px;border-radius:18px;background:var(--key);border:0;text-align:left;cursor:pointer;text-decoration:none;color:inherit;box-shadow:inset 0 -5px 0 rgb(0 0 0/.09),0 1px 0 rgb(0 0 0/.04);transition:transform .12s,box-shadow .12s,background .12s;position:relative;overflow:hidden}
+.tile:hover{transform:translateY(-3px);background:var(--panel);box-shadow:inset 0 -5px 0 var(--c),0 10px 24px -14px rgb(0 0 0/.4)}
+.tile:active{transform:translateY(1px)}
+.glyph{font-size:clamp(30px,3.4vw,40px);font-weight:700;line-height:1;color:var(--c);letter-spacing:-.03em}
+.tile b{display:block;font-family:Sora,Inter,sans-serif;font-weight:600;font-size:17px;line-height:1.2}
+.tile small{display:block;color:var(--mute);font-size:13px;line-height:1.35;margin-top:4px}
+.empty{padding:30px 0;color:var(--mute)}
+@media(max-width:520px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.tile{padding:13px;border-radius:14px}.tile b{font-size:15px}.tile small{display:none}}
+</style>
+<main class="band" id="home" style="padding-top:22px">
+ <div class="wrap">
+  <a class="feat" href="#calculadora"><span class="fk" aria-hidden="true"><i>7</i><i>8</i><i>9</i><i class="o">÷</i><i>4</i><i>5</i><i>6</i><i class="o">×</i><i>1</i><i>2</i><i>3</i><i class="q">=</i></span><span><b>Calculadora comum e científica</b><small>Some, divida, tire raiz e porcentagem direto no navegador, com o teclado do computador ou do celular.</small></span><em>Abrir</em></a>
+  <div class="chips" id="chips" role="toolbar" aria-label="Filtrar por categoria"></div>
+  <div id="groups"></div>
+<section class="guia" style="margin-inline:auto;max-width:860px">
+<h2>Calculadoras online grátis, rápidas e sem cadastro</h2>
+<p>A <strong>Calculadora Prática</strong> reúne mais de 40 calculadoras para as contas do dia a dia: salário líquido, rescisão, 13º, férias, FGTS e seguro-desemprego com as tabelas de 2026; juros compostos, parcelas e porcentagem; IMC e gasto calórico; loterias; materiais de obra; e conversões de medidas e moedas.</p>
+<p>Todas mostram o resultado na hora, enquanto você digita, e cada página explica a fórmula usada, traz um exemplo e responde às dúvidas mais comuns. Os valores que você digita ficam só no seu navegador.</p>
+<h2>Como usar</h2>
+<p>Escolha a calculadora pelos quadrados acima, filtre por categoria ou use a busca. Os campos já vêm com um exemplo preenchido; troque pelos seus números e o resultado se atualiza sozinho. Use "Copiar resultado" para colar onde quiser.</p>
+</section>
+
+ </div>
+</main>
+
+<style>
+.calc{position:fixed;inset:0;background:var(--bg);overflow-y:auto;z-index:5}
+body.pg #home{display:none}body.pg .calc{position:static;overflow:visible}
+.guia{max-width:780px;margin-top:40px}.guia h2{font-size:clamp(22px,2.6vw,28px);line-height:1.15;margin:32px 0 8px}.guia h3{font-size:18px;margin:20px 0 4px}.guia p,.guia li{color:var(--mute);font-size:17px;line-height:1.65}.guia strong{color:var(--ink)}.guia table{width:100%;border-collapse:collapse;margin:10px 0;font-size:15px}.guia td,.guia th{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left}.guia td:last-child,.guia th:last-child{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}.guia code{background:var(--key);padding:2px 6px;border-radius:6px;font-size:15px}.guia .upd{font-size:14px}
+.calc[hidden]{display:none}
+.ch{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.back{height:44px;padding:0 16px 0 12px;border-radius:12px;border:1px solid var(--line);background:var(--panel);cursor:pointer;font-weight:600;display:flex;gap:6px;align-items:center}
+.crumb{color:var(--mute);font-size:15px}
+.ct{display:flex;gap:16px;align-items:center;margin:18px 0 6px}
+.ct .glyph{width:64px;height:64px;border-radius:16px;background:var(--key);display:grid;place-items:center;font-size:24px;flex:none}
+.ct h1,.ct h2{font-size:clamp(28px,4vw,40px);line-height:1.05;margin:0;text-wrap:balance}
+.desc{color:var(--mute);margin:0 0 22px;max-width:65ch}
+.cbody{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:22px;align-items:start}
+.form{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px;display:grid;gap:16px}
+.fld span{display:block;font-weight:600;font-size:15px;margin-bottom:6px}
+.inp{display:flex;align-items:center;border:1px solid var(--line);border-radius:12px;background:var(--bg);height:50px;padding:0 12px;gap:8px}
+.inp:focus-within{border-color:var(--blue);box-shadow:0 0 0 3px color-mix(in srgb,var(--blue) 25%,transparent)}
+.inp em{font-style:normal;color:var(--mute);font-size:15px;white-space:nowrap}
+.inp input,.inp select{flex:1;border:0;background:none;height:100%;font-size:16px;outline:none;width:100%}
+.inp select{cursor:pointer}
+.lcd{background:var(--lcd);color:var(--lcdi);border-radius:22px;padding:22px;box-shadow:inset 0 0 0 1px rgb(255 255 255/.06),0 18px 40px -24px rgb(0 0 0/.6);position:sticky;top:16px}
+.cap{color:var(--lcdm);font-size:15px}
+.big{font-size:clamp(34px,5.6vw,58px);font-weight:700;line-height:1.05;letter-spacing:-.02em;margin:4px 0 2px;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.sub{color:var(--lcdm);font-size:15px;min-height:1.5em}
+.viz{margin:18px 0 6px}
+.viz:empty{display:none}
+.seg{display:flex;height:16px;border-radius:8px;overflow:hidden;gap:2px}
+.seg i{display:block}
+.leg{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:10px;font-size:13px;color:var(--lcdm)}
+.leg span{display:flex;align-items:center;gap:6px}.leg span::before{content:"";width:10px;height:10px;border-radius:3px;background:var(--c)}
+.meter{position:relative;display:flex;height:16px;border-radius:8px;overflow:visible;gap:2px;margin-top:14px}
+.meter i{display:block;height:100%}.meter i:first-child{border-radius:8px 0 0 8px}.meter i:last-of-type{border-radius:0 8px 8px 0}
+.meter b{position:absolute;top:-9px;width:4px;height:34px;margin-left:-2px;background:#fff;border-radius:2px;box-shadow:0 0 0 3px var(--lcd)}
+.cols{display:flex;align-items:flex-end;gap:3px;height:150px}
+.col{flex:1;display:flex;flex-direction:column;justify-content:flex-end;height:100%;position:relative}
+.col i{display:block}.col .j{background:var(--hot);border-radius:3px 3px 0 0}.col .a{background:#8396ff}
+.col span{position:absolute;bottom:-20px;left:50%;transform:translateX(-50%);font-size:11px;color:var(--lcdm)}
+.cols+.leg{margin-top:28px}
+.balls{display:grid;gap:10px}
+.balls div{display:flex;flex-wrap:wrap;gap:6px}
+.balls span{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--lcdi);color:var(--lcd);font-weight:700;font-family:Sora,sans-serif;font-size:15px}
+.rows{width:100%;border-collapse:collapse;margin-top:14px;font-size:15px}
+.rows td{padding:9px 0;border-top:1px solid rgb(255 255 255/.1)}
+.rows td:last-child{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;padding-left:12px;font-weight:600}
+.rows td:first-child{color:var(--lcdm)}
+.note{color:var(--lcdm);font-size:13px;margin:14px 0 0}
+.acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.acts button{height:44px;padding:0 16px;border-radius:12px;border:0;cursor:pointer;font-weight:600;background:var(--hot);color:#fff}
+.acts button.g{background:rgb(255 255 255/.1);color:var(--lcdi)}
+.acts button[hidden]{display:none}
+.kbar{display:flex;gap:8px;flex-wrap:wrap}.kbar [aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.keys{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.keys.sci{grid-template-columns:repeat(6,minmax(0,1fr))}.keys[hidden]{display:none}
+.k{height:56px;border-radius:12px;border:0;background:var(--key);font:600 20px Sora,Inter,sans-serif;cursor:pointer;box-shadow:inset 0 -4px 0 rgb(0 0 0/.1)}
+.k:active{transform:translateY(1px);box-shadow:inset 0 -1px 0 rgb(0 0 0/.1)}
+.k.op{color:var(--blue);font-size:24px}.k.eq{background:var(--hot);color:#fff}.k.fn{font-size:16px}
+.cap{overflow-wrap:anywhere}
+@media(max-width:520px){.keys.sci{grid-template-columns:repeat(4,minmax(0,1fr))}.k{height:52px}}
+.more{margin-top:34px}
+.more h3{font-size:18px;margin:0 0 12px}
+.more .grid{grid-template-columns:repeat(auto-fill,minmax(140px,1fr))}
+.more .tile small{display:none}
+@media(max-width:820px){.cbody{grid-template-columns:minmax(0,1fr)}.lcd{position:static;order:-1}}
+</style>
+<section class="calc" id="calc" hidden aria-live="polite">
+ <div class="band"><div class="wrap">
+  <div class="ch"><button class="back" id="back"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M11 3L5 9l6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Todas as calculadoras</button><span class="crumb" id="crumb"></span></div>
+  <div class="ct"><span class="glyph" id="cg"></span><h2 id="cn"></h2></div>
+  <p class="desc" id="cd"></p>
+  <div class="cbody">
+   <form class="form" id="form" autocomplete="off"></form>
+   <div class="lcd">
+    <div class="cap" id="rcap"></div>
+    <div class="big" id="rbig"></div>
+    <div class="sub" id="rsub"></div>
+    <div class="viz" id="rviz"></div>
+    <table class="rows" id="rrows"></table>
+    <p class="note" id="rnote"></p>
+    <div class="acts"><button type="button" id="copy">Copiar resultado</button><button type="button" class="g" id="regen" hidden>Gerar de novo</button></div>
+   </div>
+  </div>
+  
+  <div class="more"><h3 id="mh"></h3><div class="grid" id="mg"></div></div>
+ </div></div>
+</section>
+
+<style>
+footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+footer p{margin:0 0 6px;max-width:80ch}footer a{color:var(--ink)}
+.legal{display:flex;flex-wrap:wrap;gap:6px 18px;margin:12px 0!important}.legal a{font-weight:600;text-decoration:none}.legal a:hover{text-decoration:underline}
+.ck{position:fixed;left:12px;right:12px;bottom:12px;z-index:50;max-width:760px;margin:0 auto;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px 18px;box-shadow:0 18px 40px -16px rgb(0 0 0/.45);display:flex;flex-wrap:wrap;gap:12px 16px;align-items:center}.ck[hidden]{display:none}.ck p{margin:0;flex:1 1 320px;font-size:15px;color:var(--mute)}.ck p a{color:var(--ink)}.ck div{display:flex;gap:8px}.ck button{height:44px;padding:0 18px;border-radius:12px;font-weight:600;cursor:pointer;border:1px solid var(--line);background:var(--panel)}.ck .b1{background:var(--hot);color:#fff;border:0}
+</style>
+<footer class="band"><div class="wrap"><style>.seo{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:8px 24px;margin:0 0 22px}.seo h2{font-size:15px;margin:0 0 4px;color:var(--ink)}.seo ul{list-style:none;margin:0;padding:0}.seo a{color:var(--mute);font-size:14px;line-height:1.9;text-decoration:none}.seo a:hover{text-decoration:underline}</style><nav class="seo" aria-label="Todas as calculadoras"><div><h2>Trabalho e salário</h2><ul><li><a href="/salario-liquido/">Salário líquido</a></li><li><a href="/decimo-terceiro/">13º salário</a></li><li><a href="/ferias/">Férias</a></li><li><a href="/hora-extra/">Hora extra</a></li><li><a href="/salario-proporcional/">Salário proporcional</a></li><li><a href="/rescisao/">Rescisão trabalhista</a></li><li><a href="/fgts/">FGTS</a></li><li><a href="/seguro-desemprego/">Seguro-desemprego</a></li><li><a href="/clt-x-pj/">CLT x PJ</a></li><li><a href="/desconto-faltas/">Desconto de faltas</a></li><li><a href="/escala-12x36/">Escala 12x36</a></li></ul></div><div><h2>Finanças</h2><ul><li><a href="/juros-compostos/">Juros compostos</a></li><li><a href="/parcelas/">Parcelas e financiamento</a></li><li><a href="/porcentagem/">Porcentagem</a></li><li><a href="/regra-de-tres/">Regra de três</a></li><li><a href="/alcool-ou-gasolina/">Álcool ou gasolina</a></li><li><a href="/ipva/">IPVA</a></li></ul></div><div><h2>Loterias</h2><ul><li><a href="/combinacoes-loteria/">Custo e chance do jogo</a></li><li><a href="/gerador-loteria/">Gerador de números</a></li><li><a href="/probabilidade-lotofacil/">Probabilidade Lotofácil</a></li><li><a href="/desdobramento-lotofacil/">Desdobramento Lotofácil</a></li></ul></div><div><h2>Saúde</h2><ul><li><a href="/imc/">IMC</a></li><li><a href="/agua/">Água por dia</a></li><li><a href="/gasto-calorico/">Gasto calórico</a></li><li><a href="/periodo-fertil/">Período fértil</a></li><li><a href="/idade-gestacional/">Idade gestacional</a></li></ul></div><div><h2>Dia a dia</h2><ul><li><a href="/tempo-de-viagem/">Tempo e custo de viagem</a></li><li><a href="/idade/">Idade exata</a></li><li><a href="/dias-entre-datas/">Dias entre datas</a></li><li><a href="/horas-trabalhadas/">Calculadora de horas</a></li><li><a href="/churrasco/">Churrasco</a></li><li><a href="/pizza-para-festa/">Pizza para festa</a></li><li><a href="/calculadora/">Calculadora comum e científica</a></li></ul></div><div><h2>Casa e obra</h2><ul><li><a href="/tinta/">Tinta para parede</a></li><li><a href="/piso/">Piso e revestimento</a></li><li><a href="/concreto/">Concreto</a></li><li><a href="/consumo-energia/">Consumo de energia</a></li></ul></div><div><h2>Conversões</h2><ul><li><a href="/conversor-moedas/">Moedas</a></li><li><a href="/medidas-cozinha/">Medidas de cozinha</a></li><li><a href="/converter-massa/">Massa</a></li><li><a href="/converter-comprimento/">Comprimento</a></li><li><a href="/converter-volume/">Volume</a></li><li><a href="/converter-area/">Área</a></li><li><a href="/converter-velocidade/">Velocidade</a></li><li><a href="/converter-temperatura/">Temperatura</a></li></ul></div></nav>
+ <p>Os resultados são estimativas para ajudar no dia a dia e não substituem um contador, advogado ou profissional de saúde. Achou um erro? <a href="/contato/">Avise a gente</a>.</p>
+ <p>Trabalho: tabela INSS 2026 (teto R$ 8.475,55), IRRF 2026 com isenção até R$ 5.000 e seguro-desemprego 2026 (R$ 1.621,00 a R$ 2.518,65). Loterias: preços mínimos Caixa (Mega-Sena R$ 6, Lotofácil R$ 3,50, Quina R$ 3). IPVA: alíquotas de carros de passeio em 2026.</p>
+ <p class="legal"><a href="/sobre/">Sobre</a><a href="/contato/">Contato</a><a href="/privacidade/">Política de Privacidade</a><a href="/termos/">Termos de uso</a><a href="#" id="ckOpen">Preferências de cookies</a></p>
+ <p>© 2026 Calculadora Prática · calculadorapratica.com.br</p>
+</div></footer>
+<div class="ck" id="ck" role="dialog" aria-label="Aviso de cookies" hidden><p>Usamos cookies e armazenamento local para lembrar os valores que você digitou e para exibir anúncios. Você escolhe se aceita cookies de publicidade. Saiba mais na <a href="/privacidade/">Política de Privacidade</a>.</p><div><button class="b2" type="button" id="ckNo">Recusar</button><button class="b1" type="button" id="ckYes">Aceitar</button></div></div>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ok=x=>typeof x==='number'&&isFinite(x);
+const brl=x=>ok(x)?x.toLocaleString('pt-BR',{style:'currency',currency:'BRL'}):'—';
+const nf=(x,d=2)=>ok(x)?x.toLocaleString('pt-BR',{maximumFractionDigits:d}):'—';
+const P=s=>{s=String(s??'').trim().replace(/\s|R\$|%/g,'');if(!s)return NaN;if(s.includes(','))s=s.replace(/\./g,'').replace(',','.');else if(/^-?\d{1,3}(\.\d{3})+$/.test(s))s=s.replace(/\./g,'');return Number(s)};
+const pad=n=>String(n).padStart(2,'0');
+const iso=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+const pd=s=>{const m=/^(\d{4})-(\d\d)-(\d\d)$/.exec(s||'');return m?new Date(+m[1],m[2]-1,+m[3]):null};
+const TODAY=iso(new Date());
+const hm=min=>`${Math.floor(min/60)}h${pad(Math.round(min%60))}`;
+const comb=(n,k)=>{let r=1;for(let i=1;i<=k;i++)r=r*(n-k+i)/i;return Math.round(r)};
+const fac=s=>P((/\(([\d,]+)/.exec(s)||[])[1]);
+
+/* Tabelas 2026 */
+const FX=[[1621,.075],[2902.84,.09],[4354.27,.12],[8475.55,.14]];
+const inss=b=>{let t=0,p=0;for(const[l,a]of FX){if(b>p)t+=(Math.min(b,l)-p)*a;p=l}return t};
+const IR=[[2428.8,0,0],[2826.65,.075,182.16],[3751.05,.15,394.16],[4664.68,.225,675.49],[Infinity,.275,908.73]];
+const irrf=(rend,ins,dep=0)=>{const base=Math.max(0,rend-Math.max(ins+(dep||0)*189.59,607.2));const r=IR.find(x=>base<=x[0]);let t=Math.max(0,base*r[1]-r[2]);if(rend<=5000)t=0;else if(rend<=7350)t=Math.max(0,t-Math.max(0,978.62-.133145*rend));return t};
+
+const B='var(--c1)',H='var(--c2)',S='var(--c3)',M='var(--c4)';
+const CATS=[
+ {id:'trabalho',n:'Trabalho e salário',d:'Salário líquido, 13º, férias e horas extras com as tabelas de 2026.',c:'#2340d8'},
+ {id:'financas',n:'Finanças',d:'Juros, parcelas, porcentagem e as contas do dia a dia com dinheiro.',c:'#0f8a7a'},
+ {id:'loterias',n:'Loterias',d:'Quanto custa cada jogo, qual a chance real e um gerador de números.',c:'#8a3ffc'},
+ {id:'saude',n:'Saúde',d:'IMC, água por dia e gasto calórico.',c:'#e0457b'},
+ {id:'cotidiano',n:'Dia a dia',d:'Datas, horas, viagem, churrasco e pizza para festa.',c:'#f2542d'},
+ {id:'casa',n:'Casa e obra',d:'Tinta, piso, concreto e o gasto de energia dos aparelhos.',c:'#8a5a2b'},
+ {id:'conversoes',n:'Conversões',d:'Moedas, medidas de cozinha, massa, comprimento, volume, área, temperatura e velocidade.',c:'#c58a00'}];
+const fdt=d=>d.toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit',year:'numeric'});
+const add=(d,n)=>{const x=new Date(d);x.setDate(x.getDate()+n);return x};
+const dd=(a,b)=>Math.round((b-a)/864e5);
+const mcount=(a,b)=>{if(b<a)return 0;const n=dd(a,b)+1;const m=Math.floor(n/30.4375),r=n-m*30.4375;return m+(r>=15?1:0)};
+const seg=s=>s<=2222.17?Math.max(1621,s*.8):s<=3703.99?(s-2222.17)*.5+1777.74:2518.65;
+const opt=(...o)=>o;
+
+const U={
+ massa:{n:'Massa',g:'kg',d:'Converta entre quilos, gramas, toneladas, libras, onças e arroba.',u:{'Miligrama (mg)':.001,'Grama (g)':1,'Quilograma (kg)':1000,'Tonelada (t)':1e6,'Onça (oz)':28.349523125,'Libra (lb)':453.59237,'Arroba (15 kg)':15000},a:'Quilograma (kg)',b:'Libra (lb)'},
+ comprimento:{n:'Comprimento',g:'m',d:'Metros, centímetros, quilômetros, polegadas, pés, jardas e milhas.',u:{'Milímetro (mm)':.001,'Centímetro (cm)':.01,'Metro (m)':1,'Quilômetro (km)':1000,'Polegada (in)':.0254,'Pé (ft)':.3048,'Jarda (yd)':.9144,'Milha (mi)':1609.344},a:'Metro (m)',b:'Pé (ft)'},
+ volume:{n:'Volume',g:'L',d:'Litros, mililitros, metros cúbicos, xícaras, colheres e galões.',u:{'Mililitro (ml)':.001,'Litro (L)':1,'Metro cúbico (m³)':1000,'Xícara (240 ml)':.24,'Colher de sopa (15 ml)':.015,'Colher de chá (5 ml)':.005,'Galão americano':3.785411784,'Onça fluida (fl oz)':.0295735},a:'Litro (L)',b:'Galão americano'},
+ area:{n:'Área',g:'m²',d:'Metro quadrado, hectare, alqueire, acre e pé quadrado.',u:{'Centímetro quadrado (cm²)':1e-4,'Metro quadrado (m²)':1,'Pé quadrado (ft²)':.09290304,'Acre':4046.8564224,'Hectare (ha)':1e4,'Alqueire paulista':24200,'Quilômetro quadrado (km²)':1e6},a:'Hectare (ha)',b:'Alqueire paulista'},
+ velocidade:{n:'Velocidade',g:'km/h',d:'km/h, metros por segundo, milhas por hora e nós.',u:{'Quilômetro por hora (km/h)':1/3.6,'Metro por segundo (m/s)':1,'Milha por hora (mph)':.44704,'Nó (kn)':.514444},a:'Quilômetro por hora (km/h)',b:'Milha por hora (mph)'}};
+const TC={'Celsius (°C)':[x=>x,x=>x],'Fahrenheit (°F)':[x=>(x-32)*5/9,x=>x*9/5+32],'Kelvin (K)':[x=>x-273.15,x=>x+273.15]};
+
+const C=[
+/* TRABALHO */
+{id:'salario-liquido',cat:'trabalho',g:'R$',n:'Salário líquido',s:'Quanto cai na conta depois de INSS e IR',d:'Informe o salário bruto e veja os descontos de INSS e Imposto de Renda pelas tabelas de 2026.',
+ f:[{k:'b',l:'Salário bruto',p:'R$',v:'4500'},{k:'dep',l:'Dependentes para o IR',v:'0'},{k:'o',l:'Outros descontos (VT, plano etc.)',p:'R$',v:'0'}],
+ run:v=>{const i=inss(v.b),r=irrf(v.b,i,v.dep),o=v.o||0,l=v.b-i-r-o;return{cap:'Salário líquido',big:brl(l),sub:`${nf(l/v.b*100,1)}% do salário bruto`,rows:[['Salário bruto',brl(v.b)],['INSS','− '+brl(i)],['Imposto de Renda','− '+brl(r)],['Outros descontos','− '+brl(o)],['Desconto de INSS + IR',nf((i+r)/v.b*100,1)+'%']],seg:[['Líquido',l,B],['INSS',i,H],['IR',r,S],['Outros',o,M]],note:'INSS progressivo 2026 e IRRF com a redução da Lei 15.270/2025 (isento até R$ 5.000).'}}},
+{id:'decimo-terceiro',cat:'trabalho',g:'13º',n:'13º salário',s:'As duas parcelas e os descontos',d:'Calcule o 13º proporcional aos meses trabalhados, com a 1ª parcela sem descontos e a 2ª com INSS e IR.',
+ f:[{k:'s',l:'Salário bruto',p:'R$',v:'4500'},{k:'m',l:'Meses trabalhados no ano',v:'12',x:'meses'},{k:'dep',l:'Dependentes para o IR',v:'0'}],
+ run:v=>{const m=Math.min(12,Math.max(0,Math.round(v.m))),b=v.s*m/12,p1=b/2,i=inss(b),r=irrf(b,i,v.dep),p2=b-p1-i-r;return{cap:'13º líquido (total)',big:brl(p1+p2),sub:`${m} de 12 meses`,rows:[['13º bruto',brl(b)],['1ª parcela (até 30/nov)',brl(p1)],['INSS','− '+brl(i)],['Imposto de Renda','− '+brl(r)],['2ª parcela (até 20/dez)',brl(p2)]],seg:[['1ª parcela',p1,B],['2ª parcela',p2,'#8396ff'],['INSS',i,H],['IR',r,S]],note:'Mês com 15 dias ou mais de trabalho conta como mês inteiro.'}}},
+{id:'ferias',cat:'trabalho',g:'⅓',n:'Férias',s:'Com 1/3 e venda de 10 dias',d:'Veja o valor das férias com o adicional de 1/3 e, se quiser, com a venda de 1/3 dos dias (abono pecuniário).',
+ f:[{k:'s',l:'Salário bruto',p:'R$',v:'4500'},{k:'d',l:'Dias de férias',v:'30',x:'dias'},{k:'ab',l:'Vender 1/3 dos dias?',o:opt('Não','Sim')},{k:'dep',l:'Dependentes para o IR',v:'0'}],
+ run:v=>{const sell=v.ab==='Sim',dg=sell?v.d*2/3:v.d,fe=v.s/30*dg,t=fe/3,ab=sell?v.s/30*(v.d/3)*4/3:0,tr=fe+t,i=inss(tr),r=irrf(tr,i,v.dep),l=tr-i-r+ab;return{cap:'Férias líquidas',big:brl(l),sub:`${nf(dg,0)} dias de descanso${sell?' + '+nf(v.d/3,0)+' vendidos':''}`,rows:[['Férias',brl(fe)],['1/3 constitucional',brl(t)],['Abono pecuniário (isento)',brl(ab)],['INSS','− '+brl(i)],['Imposto de Renda','− '+brl(r)]],seg:[['Líquido',l,B],['INSS',i,H],['IR',r,S]]}}},
+{id:'hora-extra',cat:'trabalho',g:'+h',n:'Hora extra',s:'Valor da hora com 50% e 100%',d:'Descubra quanto vale sua hora e quanto você recebe pelas horas extras.',
+ f:[{k:'s',l:'Salário bruto',p:'R$',v:'3000'},{k:'j',l:'Jornada mensal',v:'220',x:'horas'},{k:'a',l:'Horas extras a 50%',v:'10',x:'horas'},{k:'b',l:'Horas extras a 100%',v:'0',x:'horas'}],
+ run:v=>{const h=v.s/v.j,a=h*1.5*v.a,b=h*2*v.b;return{cap:'Total de horas extras',big:brl(a+b),sub:`Sua hora normal vale ${brl(h)}`,rows:[['Hora normal',brl(h)],['Hora a 50%',brl(h*1.5)],['Hora a 100%',brl(h*2)],['Extras a 50%',brl(a)],['Extras a 100%',brl(b)]],note:'Valores brutos, sem DSR e sem descontos.'}}},
+{id:'salario-proporcional',cat:'trabalho',g:'½',n:'Salário proporcional',s:'Pelos dias trabalhados no mês',d:'Para quem entrou ou saiu no meio do mês: o salário proporcional aos dias trabalhados.',
+ f:[{k:'s',l:'Salário bruto mensal',p:'R$',v:'3000'},{k:'d',l:'Dias trabalhados',v:'15',x:'dias'}],
+ run:v=>{const r=v.s/30*v.d;return{cap:'Salário proporcional',big:brl(r),sub:`${nf(v.d,0)} de 30 dias`,rows:[['Valor por dia',brl(v.s/30)],['Dias trabalhados',nf(v.d,0)]],seg:[['Proporcional',r,B],['Restante do mês',Math.max(0,v.s-r),M]],note:'Usa o mês comercial de 30 dias.'}}},
+/* FINANÇAS */
+{id:'juros-compostos',cat:'financas',g:'%ᵃ',n:'Juros compostos',s:'Quanto seu dinheiro rende',d:'Simule um investimento com valor inicial, aportes mensais e taxa anual.',
+ f:[{k:'i',l:'Valor inicial',p:'R$',v:'1000'},{k:'a',l:'Aporte mensal',p:'R$',v:'300'},{k:'t',l:'Taxa de juros',v:'12',x:'% ao ano'},{k:'n',l:'Período',v:'10',x:'anos'}],
+ run:v=>{const n=Math.min(60,Math.max(1,Math.round(v.n))),m=Math.pow(1+v.t/100,1/12)-1;let s=v.i,inv=v.i;const cols=[];for(let k=1;k<=n*12;k++){s=s*(1+m)+v.a;inv+=v.a;if(k%12===0)cols.push({l:k/12,a:inv,j:s-inv})}return{cap:`Montante em ${n} anos`,big:brl(s),sub:`${brl(s-inv)} só de juros`,rows:[['Total investido',brl(inv)],['Juros ganhos',brl(s-inv)],['Taxa mensal equivalente',nf(m*100,3)+'%']],cols,leg:[['Investido','#8396ff'],['Juros','var(--hot)']]}}},
+{id:'parcelas',cat:'financas',g:'12×',n:'Parcelas e financiamento',s:'Valor da parcela e juros pagos',d:'Calcule a parcela de um empréstimo ou financiamento pela tabela Price e compare com a SAC.',
+ f:[{k:'v',l:'Valor financiado',p:'R$',v:'30000'},{k:'t',l:'Taxa de juros',v:'1,5',x:'% ao mês'},{k:'n',l:'Número de parcelas',v:'48'}],
+ run:v=>{const i=v.t/100,n=Math.round(v.n),p=i?v.v*i/(1-Math.pow(1+i,-n)):v.v/n,tot=p*n,am=v.v/n;return{cap:`Parcela fixa (Price) em ${n}×`,big:brl(p),sub:`Total pago: ${brl(tot)}`,rows:[['Total pago',brl(tot)],['Juros totais',brl(tot-v.v)],['SAC: 1ª parcela',brl(am+v.v*i)],['SAC: última parcela',brl(am*(1+i))],['SAC: juros totais',brl(v.v*i*(n+1)/2)]],seg:[['Valor financiado',v.v,B],['Juros',tot-v.v,H]]}}},
+{id:'porcentagem',cat:'financas',g:'%',n:'Porcentagem',s:'Descontos, aumentos e variações',d:'Escolha o tipo de conta de porcentagem e preencha os dois valores.',
+ f:[{k:'m',l:'Tipo de cálculo',o:opt('Quanto é X% de Y','X é quantos % de Y','Variação de X para Y','Y com aumento de X%','Y com desconto de X%')},{k:'x',l:'Valor X',v:'15'},{k:'y',l:'Valor Y',v:'200'}],
+ run:v=>{const{x,y,m}=v;const r={ 'Quanto é X% de Y':[x/100*y,`${nf(x)}% de ${nf(y)}`],'X é quantos % de Y':[x/y*100,`${nf(x)} em relação a ${nf(y)}`,'%'],'Variação de X para Y':[(y-x)/x*100,`De ${nf(x)} para ${nf(y)}`,'%'],'Y com aumento de X%':[y*(1+x/100),`${nf(y)} + ${nf(x)}%`],'Y com desconto de X%':[y*(1-x/100),`${nf(y)} − ${nf(x)}%`]}[m];return{cap:m,big:(r[2]&&r[0]>0&&m.startsWith('Var')?'+':'')+nf(r[0])+(r[2]||''),sub:r[1]}}},
+{id:'regra-de-tres',cat:'financas',g:'a:b',n:'Regra de três',s:'Direta ou inversa',d:'Se A está para B, então C está para quanto? Use a direta para grandezas que crescem juntas e a inversa quando uma sobe e a outra desce.',
+ f:[{k:'t',l:'Tipo',o:opt('Direta','Inversa')},{k:'a',l:'A',v:'2'},{k:'b',l:'B',v:'10'},{k:'c',l:'C',v:'5'}],
+ run:v=>{const x=v.t==='Direta'?v.b*v.c/v.a:v.a*v.b/v.c;return{cap:'Valor de X',big:nf(x,4),sub:`${nf(v.a)} → ${nf(v.b)}  ·  ${nf(v.c)} → X`,rows:[['Fórmula',v.t==='Direta'?'X = B × C ÷ A':'X = A × B ÷ C']]}}},
+{id:'alcool-ou-gasolina',cat:'financas',g:'⛽︎',n:'Álcool ou gasolina',s:'Qual compensa abastecer',d:'Compare os preços do etanol e da gasolina. A regra mais usada diz que o etanol compensa até 70% do preço da gasolina.',
+ f:[{k:'e',l:'Preço do etanol',p:'R$',v:'4,19',x:'/L'},{k:'g',l:'Preço da gasolina',p:'R$',v:'6,29',x:'/L'},{k:'r',l:'Limite que compensa',v:'70',x:'%'}],
+ run:v=>{const p=v.e/v.g*100,e=p<=v.r;return{cap:'Compensa abastecer com',big:e?'Etanol':'Gasolina',sub:`Etanol custa ${nf(p,1)}% do preço da gasolina`,meter:{min:50,max:100,v:p,b:[[v.r,'Etanol',B],[100,'Gasolina',H]]},rows:[['Preço máximo do etanol',brl(v.g*v.r/100)],['Relação etanol/gasolina',nf(p,1)+'%']],note:'Se souber o consumo real do seu carro, use km/L do etanol ÷ km/L da gasolina como limite.'}}},
+/* LOTERIAS */
+{id:'combinacoes-loteria',cat:'loterias',g:'C(n)',n:'Custo e chance do jogo',s:'Mega-Sena, Lotofácil e Quina',d:'Escolha o jogo e quantos números vai marcar: veja quantas apostas isso equivale, quanto custa e sua chance no prêmio principal.',
+ f:[{k:'j',l:'Jogo',o:opt('Mega-Sena','Lotofácil','Quina')},{k:'n',l:'Números marcados',v:'6'}],
+ run:v=>{const G={'Mega-Sena':[60,6,20,6],'Lotofácil':[25,15,20,3.5],'Quina':[80,5,15,3]}[v.j],[N,k,mx,pr]=G,n=Math.min(mx,Math.max(k,Math.round(v.n))),a=comb(n,k),ch=comb(N,k)/a;return{cap:`Chance no prêmio principal (${v.j})`,big:'1 em '+nf(ch,0),sub:`${n} números marcados${n!==Math.round(v.n)?` (permitido de ${k} a ${mx})`:''}`,rows:[['Apostas simples equivalentes',nf(a,0)],['Custo estimado',brl(a*pr)],['Preço da aposta mínima',brl(pr)],['Total de combinações possíveis',nf(comb(N,k),0)]],note:'Preços mínimos da Caixa; confira a tabela oficial antes de apostar.'}}},
+{id:'gerador-loteria',cat:'loterias',g:'🎲︎',n:'Gerador de números',s:'Palpites aleatórios',d:'Gere jogos aleatórios para Mega-Sena, Lotofácil ou Quina. Todos os números têm a mesma chance; o gerador só poupa tempo.',
+ f:[{k:'j',l:'Jogo',o:opt('Mega-Sena','Lotofácil','Quina')},{k:'q',l:'Quantidade de jogos',v:'3'}],regen:1,
+ run:v=>{const[N,k]={'Mega-Sena':[60,6],'Lotofácil':[25,15],'Quina':[80,5]}[v.j],q=Math.min(10,Math.max(1,Math.round(v.q))),balls=[];for(let t=0;t<q;t++){const s=new Set;while(s.size<k)s.add(1+Math.floor(Math.random()*N));balls.push([...s].sort((a,b)=>a-b))}return{cap:v.j,big:`${q} jogo${q>1?'s':''}`,sub:`${k} números de 1 a ${N}`,balls}}},
+/* SAÚDE */
+{id:'imc',cat:'saude',g:'IMC',n:'IMC',s:'Índice de massa corporal',d:'Calcule seu IMC e veja a classificação da Organização Mundial da Saúde.',
+ f:[{k:'p',l:'Peso',v:'72',x:'kg'},{k:'a',l:'Altura',v:'175',x:'cm'}],
+ run:v=>{const h=v.a/100,i=v.p/(h*h),c=i<18.5?'Abaixo do peso':i<25?'Peso normal':i<30?'Sobrepeso':i<35?'Obesidade grau I':i<40?'Obesidade grau II':'Obesidade grau III';return{cap:'Seu IMC',big:nf(i,1),sub:c,meter:{min:15,max:40,v:i,b:[[18.5,'Abaixo',S],[25,'Normal',B],[30,'Sobrepeso',S],[40,'Obesidade',H]]},rows:[['Faixa de peso normal para sua altura',`${nf(18.5*h*h,1)} a ${nf(24.9*h*h,1)} kg`]],note:'O IMC é um indicador geral e não avalia composição corporal. Converse com um profissional de saúde.'}}},
+{id:'agua',cat:'saude',g:'H₂O',n:'Água por dia',s:'Quanto beber pelo seu peso',d:'Uma referência comum é 35 ml de água por quilo de peso por dia.',
+ f:[{k:'p',l:'Peso',v:'70',x:'kg'},{k:'x',l:'Minutos de exercício hoje',v:'0',x:'min'}],
+ run:v=>{const ml=v.p*35+v.x/30*350;return{cap:'Água recomendada hoje',big:nf(ml/1000,1)+' L',sub:`cerca de ${nf(Math.ceil(ml/250),0)} copos de 250 ml`,rows:[['Base (35 ml/kg)',nf(v.p*35,0)+' ml'],['Extra pelo exercício',nf(v.x/30*350,0)+' ml'],['Garrafas de 500 ml',nf(Math.ceil(ml/500),0)]],note:'Referência geral; calor, gestação e condições de saúde mudam a necessidade.'}}},
+{id:'gasto-calorico',cat:'saude',g:'kcal',n:'Gasto calórico',s:'Metabolismo basal e diário',d:'Estimativa do gasto de energia pela fórmula de Mifflin-St Jeor e pelo seu nível de atividade.',
+ f:[{k:'s',l:'Sexo',o:opt('Feminino','Masculino')},{k:'i',l:'Idade',v:'30',x:'anos'},{k:'p',l:'Peso',v:'70',x:'kg'},{k:'a',l:'Altura',v:'170',x:'cm'},{k:'n',l:'Nível de atividade',o:opt('Sedentário (1,2)','Leve (1,375)','Moderado (1,55)','Intenso (1,725)','Muito intenso (1,9)')}],
+ run:v=>{const t=10*v.p+6.25*v.a-5*v.i+(v.s==='Masculino'?5:-161),g=t*fac(v.n);return{cap:'Gasto diário estimado',big:nf(g,0)+' kcal',sub:v.n.replace(/ \(.*/,''),rows:[['Metabolismo basal',nf(t,0)+' kcal'],['Fator de atividade','× '+nf(fac(v.n),3)]],note:'Estimativa populacional; o gasto real varia de pessoa para pessoa.'}}},
+/* COTIDIANO */
+{id:'tempo-de-viagem',cat:'cotidiano',g:'km',n:'Tempo e custo de viagem',s:'Horas na estrada e gasto',d:'Distância, velocidade média e paradas: veja quanto tempo leva e quanto vai gastar de combustível e pedágio.',
+ f:[{k:'d',l:'Distância',v:'450',x:'km'},{k:'v',l:'Velocidade média',v:'90',x:'km/h'},{k:'p',l:'Tempo de paradas',v:'30',x:'min'},{k:'c',l:'Consumo do carro',v:'12',x:'km/L'},{k:'f',l:'Preço do combustível',p:'R$',v:'6,29',x:'/L'},{k:'t',l:'Pedágios',p:'R$',v:'0'}],
+ run:v=>{const m=v.d/v.v*60+v.p,l=v.d/v.c,cf=l*v.f;return{cap:'Tempo total de viagem',big:hm(m),sub:`${hm(v.d/v.v*60)} dirigindo + ${nf(v.p,0)} min de paradas`,rows:[['Combustível',nf(l,1)+' L'],['Gasto com combustível',brl(cf)],['Pedágios',brl(v.t)],['Custo total',brl(cf+v.t)],['Custo por km',brl((cf+v.t)/v.d)]],seg:[['Combustível',cf,B],['Pedágio',v.t,H]]}}},
+{id:'idade',cat:'cotidiano',g:'🎂︎',n:'Idade exata',s:'Anos, meses e dias',d:'Coloque a data de nascimento para saber a idade exata e quantos dias faltam para o próximo aniversário.',
+ f:[{k:'n',l:'Data de nascimento',t:'date',v:'1990-05-20'}],
+ run:v=>{const b=pd(v.n),t=pd(TODAY);if(!b||b>t)return null;let y=t.getFullYear()-b.getFullYear(),m=t.getMonth()-b.getMonth(),d=t.getDate()-b.getDate();if(d<0){m--;d+=new Date(t.getFullYear(),t.getMonth(),0).getDate()}if(m<0){y--;m+=12}let nx=new Date(t.getFullYear(),b.getMonth(),b.getDate());if(nx<t)nx.setFullYear(nx.getFullYear()+1);const fd=Math.round((nx-t)/864e5);return{cap:'Sua idade',big:`${y} anos`,sub:`${m} meses e ${d} dias`,rows:[['Dias vividos',nf(Math.round((t-b)/864e5),0)],['Semanas vividas',nf(Math.floor((t-b)/6048e5),0)],['Próximo aniversário',fd?`em ${fd} dias`:'hoje!']]}}},
+{id:'dias-entre-datas',cat:'cotidiano',g:'📅︎',n:'Dias entre datas',s:'Corridos e úteis',d:'Conte quantos dias, semanas e dias úteis existem entre duas datas.',
+ f:[{k:'a',l:'Data inicial',t:'date',v:TODAY},{k:'b',l:'Data final',t:'date',v:TODAY.slice(0,4)+'-12-31'}],
+ run:v=>{let a=pd(v.a),b=pd(v.b);if(!a||!b)return null;const neg=b<a;if(neg)[a,b]=[b,a];const n=Math.round((b-a)/864e5);let u=0;if(n<4e4){const d=new Date(a);for(let i=0;i<n;i++){d.setDate(d.getDate()+1);const w=d.getDay();if(w&&w<6)u++}}return{cap:'Dias corridos',big:nf(n,0)+' dias',sub:neg?'A data final é anterior à inicial':`${nf(Math.floor(n/7),0)} semanas e ${n%7} dias`,rows:[['Dias úteis (seg a sex)',nf(u,0)],['Meses (aprox.)',nf(n/30.4375,1)],['Horas',nf(n*24,0)]],note:'Dias úteis não descontam feriados.'}}},
+{id:'horas-trabalhadas',cat:'cotidiano',g:'⏱︎',n:'Calculadora de horas',s:'Entrada, saída e intervalo',d:'Calcule as horas trabalhadas no dia e veja o resultado também em horas decimais.',
+ f:[{k:'a',l:'Entrada',t:'time',v:'08:00'},{k:'b',l:'Saída',t:'time',v:'17:48'},{k:'i',l:'Intervalo',v:'60',x:'min'},{k:'j',l:'Jornada do dia',v:'8',x:'horas'}],
+ run:v=>{const m=s=>{const[h,mi]=String(s).split(':').map(Number);return h*60+mi};if(!v.a||!v.b)return null;let w=m(v.b)-m(v.a);if(w<0)w+=1440;w-=v.i||0;const ex=w-v.j*60;return{cap:'Horas trabalhadas',big:hm(Math.max(0,w)),sub:`${nf(w/60,2)} horas decimais`,rows:[['Total em minutos',nf(w,0)],[ex>=0?'Horas extras':'Faltam para a jornada',hm(Math.abs(ex))]]}}},
+{id:'churrasco',cat:'cotidiano',g:'🔥︎',n:'Churrasco',s:'Carne, carvão e bebida',d:'Quantas pessoas vêm? A conta usa 400 g de carne por homem, 300 g por mulher e 200 g por criança.',
+ f:[{k:'h',l:'Homens',v:'6'},{k:'m',l:'Mulheres',v:'6'},{k:'c',l:'Crianças',v:'2'}],
+ run:v=>{const k=v.h*.4+v.m*.3+v.c*.2,p=v.h+v.m+v.c;return{cap:'Carne no total',big:nf(k,1)+' kg',sub:`para ${nf(p,0)} pessoas`,rows:[['Carne bovina (55%)',nf(k*.55,1)+' kg'],['Linguiça (25%)',nf(k*.25,1)+' kg'],['Frango (20%)',nf(k*.2,1)+' kg'],['Pão de alho',nf(Math.ceil(v.h+v.m+v.c/2),0)+' un.'],['Carvão',nf(Math.ceil(k),0)+' kg'],['Refrigerante e água',nf(Math.ceil(p),0)+' L'],['Gelo',nf(Math.ceil(p/2),0)+' kg']],seg:[['Bovina',k*.55,H],['Linguiça',k*.25,S],['Frango',k*.2,B]]}}},
+{id:'pizza-para-festa',cat:'cotidiano',g:'🍕︎',n:'Pizza para festa',s:'Quantas pizzas pedir',d:'Calcule quantas pizzas pedir pela quantidade de convidados e pela fome do grupo.',
+ f:[{k:'a',l:'Adultos',v:'10'},{k:'c',l:'Crianças',v:'4'},{k:'f',l:'Fome do grupo',o:opt('Normal (3 fatias)','Pouca (2 fatias)','Muita (4 fatias)')},{k:'t',l:'Tamanho da pizza',o:opt('Grande (8 fatias)','Média (6 fatias)','Família (12 fatias)')}],
+ run:v=>{const fa=Math.ceil(v.a*fac(v.f)+v.c*1.5),t=fac(v.t),n=Math.ceil(fa/t);return{cap:'Pizzas para pedir',big:`${n} pizza${n>1?'s':''}`,sub:v.t.replace(/ \(.*/,'').toLowerCase()+`s · ${fa} fatias no total`,rows:[['Fatias por adulto',nf(fac(v.f),0)],['Fatias por criança','1,5'],['Fatias que sobram',nf(n*t-fa,0)]]}}},
+/* CALCULADORA COMUM */
+{id:'calculadora',cat:'cotidiano',g:'±',n:'Calculadora comum e científica',s:'Contas rápidas, raiz, potência, seno…',d:'Use os botões ou o teclado do computador. Toque em “Científica” para ver raiz, potência, seno, logaritmo e outras funções.',custom:1,f:[]},
+/* TRABALHO (novas) */
+{id:'rescisao',cat:'trabalho',g:'✕CLT',n:'Rescisão trabalhista',s:'Verbas, aviso prévio e FGTS',d:'Estimativa das verbas rescisórias pelo motivo da saída: saldo de salário, aviso prévio, 13º e férias proporcionais, multa e saque do FGTS.',
+ f:[{k:'s',l:'Último salário bruto',p:'R$',v:'3000'},{k:'a',l:'Data de admissão',t:'date',v:'2023-03-01'},{k:'b',l:'Data de saída',t:'date',v:TODAY},{k:'mo',l:'Motivo',o:opt('Demissão sem justa causa','Pedido de demissão','Acordo entre as partes','Demissão por justa causa')},{k:'av',l:'Aviso prévio',o:opt('Indenizado','Trabalhado','Não cumprido (pedido de demissão)')},{k:'fv',l:'Tem férias vencidas?',o:opt('Não','Sim')},{k:'fg',l:'Saldo atual do FGTS',p:'R$',v:'6000'}],
+ run:v=>{const a=pd(v.a),b=pd(v.b);if(!a||!b||b<a)return null;const s=v.s,mo=v.mo,jc=mo.includes('justa causa')&&!mo.includes('sem'),sj=mo.includes('sem justa'),ac=mo.includes('Acordo'),pe=mo.includes('Pedido');
+  let y=b.getFullYear()-a.getFullYear();if(b.getMonth()<a.getMonth()||(b.getMonth()===a.getMonth()&&b.getDate()<a.getDate()))y--;
+  const da=Math.min(90,30+3*Math.max(0,y)),sal=s/30*Math.min(30,b.getDate());
+  let av=0;if(v.av==='Indenizado'&&(sj||ac))av=s/30*da*(ac?.5:1);if(pe&&v.av.startsWith('Não'))av=-s;
+  const j1=new Date(b.getFullYear(),0,1),m13=jc?0:Math.min(12,mcount(a>j1?a:j1,b)),d13=s/12*m13;
+  let an=new Date(b.getFullYear(),a.getMonth(),a.getDate());if(an>b)an.setFullYear(an.getFullYear()-1);if(an<a)an=a;
+  const mf=jc?0:Math.min(12,mcount(an,b)),fp=s/12*mf*4/3,fv=v.fv==='Sim'?s*4/3:0,ins=inss(sal)+inss(d13);
+  const tot=sal+av+d13+fp+fv-ins,mul=v.fg*(sj?.4:ac?.2:0),saq=v.fg*(sj?1:ac?.8:0);
+  return{cap:'Verbas rescisórias (estimativa)',big:brl(tot),sub:saq+mul>0?`+ ${brl(saq+mul)} do FGTS (saque + multa)`:'Sem saque do FGTS neste motivo',rows:[['Saldo de salário ('+Math.min(30,b.getDate())+' dias)',brl(sal)],[av<0?'Desconto do aviso não cumprido':'Aviso prévio'+(av?` (${ac?da/2:da} dias)`:''),av<0?'− '+brl(-av):brl(av)],[`13º proporcional (${m13}/12)`,brl(d13)],[`Férias proporcionais + 1/3 (${mf}/12)`,brl(fp)],['Férias vencidas + 1/3',brl(fv)],['INSS','− '+brl(ins)],['Multa do FGTS',brl(mul)],['Saque do FGTS',brl(saq)],['Tempo de casa',`${Math.max(0,y)} ano${y===1?'':'s'}`]],seg:[['Verbas',Math.max(0,tot),B],['Saque FGTS',saq,'#8396ff'],['Multa FGTS',mul,H]],note:'Não inclui IR, médias de horas extras, adicionais nem a projeção do aviso nas férias e no 13º. Confira com o RH ou um advogado.'}}},
+{id:'fgts',cat:'trabalho',g:'8%',n:'FGTS',s:'Depósitos e saldo futuro',d:'Veja quanto a empresa deposita por mês (8% do salário) e quanto o FGTS acumula com o rendimento de 3% ao ano.',
+ f:[{k:'s',l:'Salário bruto',p:'R$',v:'3000'},{k:'f',l:'Saldo atual do FGTS',p:'R$',v:'0'},{k:'m',l:'Período',v:'24',x:'meses'}],
+ run:v=>{const r=Math.pow(1.03,1/12)-1,d=v.s*.08,n=Math.min(600,Math.max(1,Math.round(v.m)));let t=v.f;for(let i=0;i<n;i++)t=t*(1+r)+d;const dep=d*n;return{cap:`Saldo do FGTS em ${n} meses`,big:brl(t),sub:`Depósito mensal de ${brl(d)}`,rows:[['Total depositado',brl(dep)],['Rendimento',brl(t-dep-v.f)],['Multa de 40% (sem justa causa)',brl(t*.4)]],seg:[['Saldo inicial',v.f,M],['Depósitos',dep,B],['Rendimento',t-dep-v.f,H]],note:'Considera 3% ao ano e não inclui TR, distribuição de lucros nem os depósitos sobre o 13º.'}}},
+{id:'seguro-desemprego',cat:'trabalho',g:'SD',n:'Seguro-desemprego',s:'Valor e número de parcelas',d:'Informe os 3 últimos salários antes da demissão e há quanto tempo trabalhou. Usa a tabela do Ministério do Trabalho de 2026.',
+ f:[{k:'a',l:'Salário do penúltimo mês',p:'R$',v:'3000'},{k:'b',l:'Salário do antepenúltimo mês',p:'R$',v:'3000'},{k:'c',l:'Salário do último mês',p:'R$',v:'3000'},{k:'m',l:'Meses trabalhados (últimos 36)',v:'18',x:'meses'},{k:'q',l:'Qual solicitação é esta?',o:opt('1ª solicitação','2ª solicitação','3ª ou mais')}],
+ run:v=>{const md=(v.a+v.b+v.c)/3,p=seg(md),m=v.m,q=v.q[0],min=q==='1'?12:q==='2'?9:6,n=m<min?0:m>=24?5:m>=12?4:3;return n?{cap:'Valor da parcela',big:brl(p),sub:`${n} parcelas · ${brl(p*n)} no total`,rows:[['Média salarial',brl(md)],['Parcelas',nf(n,0)],['Total a receber',brl(p*n)]],note:'Tabela 2026: mínimo R$ 1.621,00 e teto R$ 2.518,65. Só para demissão sem justa causa.'}:{cap:'Resultado',big:'Sem direito',sub:`Na ${v.q.toLowerCase()} é preciso ter pelo menos ${min} meses trabalhados.`,rows:[['Média salarial',brl(md)],['Valor que seria pago',brl(p)]]}}},
+{id:'clt-x-pj',cat:'trabalho',g:'PJ',n:'CLT x PJ',s:'Qual proposta rende mais',d:'Compare um salário CLT (com 13º, férias, FGTS e benefícios) com um faturamento como PJ no Simples Nacional.',
+ f:[{k:'s',l:'Salário CLT bruto',p:'R$',v:'6000'},{k:'be',l:'Benefícios CLT por mês (VR, plano…)',p:'R$',v:'800'},{k:'f',l:'Faturamento PJ por mês',p:'R$',v:'9000'},{k:'i',l:'Imposto PJ',v:'6',x:'%'},{k:'c',l:'Custos PJ por mês (contador…)',p:'R$',v:'300'}],
+ run:v=>{const ln=x=>{const i=inss(x);return x-i-irrf(x,i)},l=ln(v.s),clt=12*l+ln(v.s)+(ln(v.s*4/3)-l)+v.s*.08*13.333+12*v.be;const ipj=f=>Math.min(f*.28,8475.55)*.11,pjm=v.f*(1-v.i/100)-ipj(v.f)-v.c,pj=12*pjm,eq=(clt/12+v.c)/(1-v.i/100-.0308),w=pj>=clt;return{cap:'Rende mais por ano',big:w?'PJ':'CLT',sub:`Diferença de ${brl(Math.abs(pj-clt))} por ano`,rows:[['CLT: total anual líquido',brl(clt)],['PJ: total anual líquido',brl(pj)],['PJ: líquido por mês',brl(pjm)],['Faturamento PJ para empatar',brl(eq)]],seg:[['CLT',clt,B],['PJ',Math.max(0,pj),H]],note:'CLT inclui 13º, 1/3 de férias, FGTS e benefícios. PJ: pró-labore de 28% com INSS de 11%, sem férias e 13º.'}}},
+{id:'desconto-faltas',cat:'trabalho',g:'−1d',n:'Desconto de faltas',s:'Dia e descanso semanal',d:'Calcule quanto é descontado por faltas sem justificativa, incluindo a perda do descanso semanal remunerado (DSR).',
+ f:[{k:'s',l:'Salário bruto',p:'R$',v:'3000'},{k:'f',l:'Faltas sem justificativa',v:'2',x:'dias'},{k:'w',l:'Semanas com falta',v:'1',x:'semanas'}],
+ run:v=>{const d=v.s/30,t=d*(v.f+v.w);return{cap:'Desconto total',big:brl(t),sub:`Salário com desconto: ${brl(v.s-t)}`,rows:[['Valor do dia',brl(d)],['Desconto das faltas',brl(d*v.f)],['Perda do DSR',brl(d*v.w)]],seg:[['Salário',v.s-t,B],['Desconto',t,H]],note:'Cada semana com falta sem justificativa pode perder um dia de DSR.'}}},
+{id:'escala-12x36',cat:'trabalho',g:'12×36',n:'Escala 12x36',s:'Seus plantões no mês',d:'Informe a data de um plantão e o mês: a calculadora mostra em quais dias você trabalha e quantas horas fará.',
+ f:[{k:'a',l:'Data de um plantão',t:'date',v:TODAY},{k:'m',l:'Mês',t:'month',v:TODAY.slice(0,7)},{k:'h',l:'Horas por plantão',v:'12',x:'horas'}],
+ run:v=>{const a=pd(v.a),mm=/^(\d{4})-(\d\d)$/.exec(v.m||'');if(!a||!mm)return null;const y=+mm[1],m=mm[2]-1,n=new Date(y,m+1,0).getDate(),ds=[];for(let d=1;d<=n;d++){const x=dd(a,new Date(y,m,d));if(((x%2)+2)%2===0)ds.push(d)}return{cap:new Date(y,m,1).toLocaleDateString('pt-BR',{month:'long',year:'numeric'}),big:`${ds.length} plantões`,sub:`${nf(ds.length*v.h,0)} horas no mês`,balls:[ds],rows:[['Dias de folga',nf(n-ds.length,0)],['Horas por semana (média)',nf(ds.length*v.h/(n/7),1)]]}}},
+/* LOTERIAS (novas) */
+{id:'probabilidade-lotofacil',cat:'loterias',g:'P(15)',n:'Probabilidade Lotofácil',s:'Chance de 11 a 15 acertos',d:'Veja a chance de acertar 11, 12, 13, 14 ou 15 números marcando de 15 a 20 dezenas.',
+ f:[{k:'n',l:'Números marcados',v:'15'}],
+ run:v=>{const n=Math.min(20,Math.max(15,Math.round(v.n))),T=comb(25,15),ch=h=>{const w=comb(n,h)*comb(25-n,15-h);return w?T/w:Infinity};return{cap:'Chance de acertar 15',big:'1 em '+nf(ch(15),0),sub:`${n} números marcados · ${brl(comb(n,15)*3.5)}`,rows:[15,14,13,12,11].map(h=>[`${h} acertos`,'1 em '+nf(ch(h),1)])}}},
+{id:'desdobramento-lotofacil',cat:'loterias',g:'⇉15',n:'Desdobramento Lotofácil',s:'Separe seus números em jogos',d:'Digite de 16 a 20 números: a calculadora mostra quantos jogos de 15 dezenas cobrem todas as combinações e quanto custa. Com 16 números, lista os jogos.',
+ f:[{k:'t',l:'Seus números (separados por espaço)',t:'text',v:'01 02 03 05 07 08 10 11 13 14 16 18 20 22 24 25'}],
+ run:v=>{const ns=[...new Set(String(v.t).split(/[^\d]+/).map(Number).filter(x=>x>=1&&x<=25))].sort((a,b)=>a-b);const n=ns.length;if(n<16||n>20)return{cap:'Desdobramento',big:`${n} números`,sub:'Digite de 16 a 20 números entre 1 e 25.'};const j=comb(n,15);return{cap:'Jogos de 15 números',big:`${nf(j,0)} jogos`,sub:`Custo: ${brl(j*3.5)}`,balls:n===16?ns.map(x=>ns.filter(y=>y!==x)):[ns],rows:[['Números escolhidos',nf(n,0)],['Garantia','15 acertos se os 15 sorteados estiverem entre os seus']],note:n===16?'Cada linha é um jogo (seus 16 números menos um).':'A primeira linha mostra seus números; a lista completa fica grande demais para exibir.'}}},
+/* SAÚDE (novas) */
+{id:'periodo-fertil',cat:'saude',g:'♀',n:'Período fértil',s:'Ovulação e próximos ciclos',d:'Pela data da última menstruação e a duração do ciclo, veja os dias férteis e a data provável da ovulação.',
+ f:[{k:'d',l:'Primeiro dia da última menstruação',t:'date',v:iso(add(new Date(),-10))},{k:'c',l:'Duração do ciclo',v:'28',x:'dias'}],
+ run:v=>{const d=pd(v.d),c=Math.round(v.c);if(!d||c<20||c>45)return null;const cy=k=>{const s=add(d,c*k),o=add(s,c-14);return[s,o,add(o,-5),add(o,1)]};const[,o,f1,f2]=cy(0);return{cap:'Período fértil',big:`${fdt(f1).slice(0,5)} a ${fdt(f2).slice(0,5)}`,sub:`Ovulação provável em ${fdt(o)}`,rows:[['Próxima menstruação',fdt(add(d,c))],...[1,2].map(k=>{const[,o2,a,b]=cy(k);return[`Ciclo seguinte ${k}: fértil`,`${fdt(a).slice(0,5)} a ${fdt(b).slice(0,5)}`]})],note:'Estimativa para ciclos regulares. Não serve como método para evitar gravidez.'}}},
+{id:'idade-gestacional',cat:'saude',g:'40s',n:'Idade gestacional',s:'Semanas e data provável do parto',d:'Pela data da última menstruação, veja de quantas semanas está a gestação e a data provável do parto (regra de Naegele).',
+ f:[{k:'d',l:'Primeiro dia da última menstruação',t:'date',v:iso(add(new Date(),-120))}],
+ run:v=>{const d=pd(v.d),t=pd(TODAY);if(!d)return null;const n=dd(d,t);if(n<0||n>300)return{cap:'Idade gestacional',big:'—',sub:'Confira a data: ela precisa estar nos últimos 300 dias.'};const w=Math.floor(n/7),x=n%7;return{cap:'Idade gestacional',big:`${w} semanas e ${x} dia${x===1?'':'s'}`,sub:`${w<14?1:w<28?2:3}º trimestre`,meter:{min:0,max:40,v:n/7,b:[[13.86,'1º trimestre',B],[27.86,'2º trimestre','#8396ff'],[40,'3º trimestre',H]]},rows:[['Data provável do parto',fdt(add(d,280))],['Faltam',`${Math.max(0,280-n)} dias`]],note:'Estimativa; o ultrassom do primeiro trimestre dá a data mais precisa.'}}},
+/* FINANÇAS (novas) */
+{id:'ipva',cat:'financas',g:'IPVA',n:'IPVA',s:'Valor por estado',d:'Calcule o IPVA do carro pelo valor da tabela FIPE e pela alíquota do seu estado.',
+ f:[{k:'v',l:'Valor do carro (tabela FIPE)',p:'R$',v:'80000'},{k:'e',l:'Estado',o:opt('SP (4%)','MG (4%)','RJ (4%)','DF (3,5%)','RS (3%)','SC (2%)','ES (2%)','PR (1,9%)','Outro estado (use a alíquota abaixo)')},{k:'x',l:'Alíquota (só para outro estado)',v:'3',x:'%'},{k:'d',l:'Desconto para pagar à vista',v:'3',x:'%'}],
+ run:v=>{const al=isFinite(fac(v.e))?fac(v.e):v.x,t=v.v*al/100;return{cap:'IPVA do ano',big:brl(t),sub:`Alíquota de ${nf(al,2)}%`,rows:[['À vista com desconto',brl(t*(1-v.d/100))],['Em 3 parcelas',`3 × ${brl(t/3)}`],['Economia à vista',brl(t*v.d/100)]],note:'Alíquotas de carros de passeio em 2026. Descontos, isenções e parcelas variam: confira na Secretaria da Fazenda do seu estado.'}}},
+/* CASA E OBRA */
+{id:'tinta',cat:'casa',g:'m²',n:'Tinta para parede',s:'Litros, latas e galões',d:'Some a largura das paredes, informe a altura e desconte portas e janelas para saber quanta tinta comprar.',
+ f:[{k:'l',l:'Largura total das paredes',v:'14',x:'m'},{k:'h',l:'Altura',v:'2,7',x:'m'},{k:'v',l:'Área de portas e janelas',v:'3',x:'m²'},{k:'d',l:'Demãos',v:'2'},{k:'r',l:'Rendimento da tinta',v:'10',x:'m²/L por demão'}],
+ run:v=>{const a=Math.max(0,v.l*v.h-v.v),L=a*v.d/v.r,la=Math.floor(L/18),rest=L-la*18,ga=Math.ceil(rest/3.6-1e-9);return{cap:'Tinta necessária',big:nf(L,1)+' L',sub:`para ${nf(a,1)} m² de parede`,rows:[['Latas de 18 L + galões de 3,6 L',`${la} lata${la===1?'':'s'} + ${ga} ${ga===1?'galão':'galões'}`],['Só galões de 3,6 L',nf(Math.ceil(L/3.6-1e-9),0)],['Área pintada (todas as demãos)',nf(a*v.d,1)+' m²']],note:'O rendimento real está na lata e muda com a cor e a superfície.'}}},
+{id:'piso',cat:'casa',g:'▦',n:'Piso e revestimento',s:'Peças, caixas e perda',d:'Calcule quantas peças e caixas de piso comprar, com margem para recortes e quebras.',
+ f:[{k:'c',l:'Comprimento do cômodo',v:'4',x:'m'},{k:'l',l:'Largura do cômodo',v:'3',x:'m'},{k:'a',l:'Lado A da peça',v:'60',x:'cm'},{k:'b',l:'Lado B da peça',v:'60',x:'cm'},{k:'p',l:'Margem de perda',v:'10',x:'%'},{k:'x',l:'Metros quadrados por caixa',v:'2,16',x:'m²'}],
+ run:v=>{const ar=v.c*v.l,at=ar*(1+v.p/100),pc=Math.ceil(at/(v.a*v.b/1e4)),cx=Math.ceil(at/v.x);return{cap:'Caixas de piso',big:`${cx} caixa${cx===1?'':'s'}`,sub:`${nf(cx*v.x,2)} m² comprados`,rows:[['Área do cômodo',nf(ar,2)+' m²'],['Área com perda',nf(at,2)+' m²'],['Peças necessárias',nf(pc,0)],['Rodapé (perímetro)',nf(2*(v.c+v.l),1)+' m']]}}},
+{id:'concreto',cat:'casa',g:'m³',n:'Concreto',s:'Cimento, areia e brita',d:'Calcule o volume de uma laje, piso ou base de concreto e os materiais pelo traço 1:2:3.',
+ f:[{k:'c',l:'Comprimento',v:'3',x:'m'},{k:'l',l:'Largura',v:'3',x:'m'},{k:'e',l:'Espessura',v:'8',x:'cm'},{k:'p',l:'Margem de perda',v:'5',x:'%'}],
+ run:v=>{const m=v.c*v.l*v.e/100*(1+v.p/100);return{cap:'Volume de concreto',big:nf(m,2)+' m³',sub:'traço 1:2:3 (cimento : areia : brita)',rows:[['Cimento (sacos de 50 kg)',nf(Math.ceil(m*7-1e-9),0)],['Areia',nf(m*.55,2)+' m³'],['Brita',nf(m*.85,2)+' m³'],['Água',nf(m*185,0)+' L']],note:'Valores médios de obra; para estruturas, siga o projeto de um engenheiro.'}}},
+{id:'consumo-energia',cat:'casa',g:'kWh',n:'Consumo de energia',s:'Quanto um aparelho gasta',d:'Descubra o consumo e o custo de um aparelho pela potência, pelas horas de uso e pela tarifa da sua conta de luz.',
+ f:[{k:'w',l:'Potência do aparelho',v:'1500',x:'W'},{k:'h',l:'Uso por dia',v:'1',x:'horas'},{k:'d',l:'Dias de uso no mês',v:'30',x:'dias'},{k:'t',l:'Tarifa de energia',p:'R$',v:'0,85',x:'/kWh'}],
+ run:v=>{const k=v.w/1000*v.h*v.d;return{cap:'Custo por mês',big:brl(k*v.t),sub:`${nf(k,1)} kWh por mês`,rows:[['Custo por hora de uso',brl(v.w/1000*v.t)],['Custo por dia',brl(v.w/1000*v.h*v.t)],['Custo por ano',brl(k*v.t*12)]],note:'Pegue a tarifa com impostos na sua conta de luz (valor total ÷ kWh).'}}},
+/* CONVERSÕES (novas) */
+{id:'conversor-moedas',cat:'conversoes',g:'US$',n:'Moedas',s:'Real, dólar e euro',d:'Converta entre real, dólar e euro. Digite a cotação do dia: as cotações abaixo são só de exemplo.',
+ f:[{k:'x',l:'Valor',v:'100'},{k:'a',l:'De',o:opt('Dólar (US$)','Real (R$)','Euro (€)')},{k:'b',l:'Para',o:opt('Real (R$)','Dólar (US$)','Euro (€)')},{k:'u',l:'Cotação do dólar (exemplo)',p:'R$',v:'5,40'},{k:'e',l:'Cotação do euro (exemplo)',p:'R$',v:'6,30'}],
+ run:v=>{const R={'Real (R$)':1,'Dólar (US$)':v.u,'Euro (€)':v.e},r=v.x*R[v.a]/R[v.b],sy=s=>/\(([^)]+)\)/.exec(s)[1];return{cap:`${sy(v.a)} ${nf(v.x)} =`,big:`${sy(v.b)} ${nf(r,2)}`,sub:v.b.replace(/ \(.*/,''),rows:Object.keys(R).map(k=>[k,`${sy(k)} ${nf(v.x*R[v.a]/R[k],2)}`]),note:'Cotação comercial, sem IOF nem taxas do cartão ou da casa de câmbio.'}}},
+{id:'medidas-cozinha',cat:'conversoes',g:'🥄︎',n:'Medidas de cozinha',s:'Xícaras e colheres em gramas',d:'Transforme xícaras e colheres em gramas para cada ingrediente. Usa a xícara de 240 ml.',
+ f:[{k:'i',l:'Ingrediente',o:opt('Farinha de trigo (120 g)','Açúcar refinado (180 g)','Açúcar mascavo (150 g)','Manteiga (200 g)','Arroz cru (185 g)','Aveia em flocos (80 g)','Chocolate em pó (90 g)','Fubá (120 g)','Polvilho (150 g)','Leite (240 g)','Óleo (220 g)')},{k:'q',l:'Quantidade',v:'2'},{k:'m',l:'Medida',o:opt('Xícara (1)','Colher de sopa (0,0625)','Colher de chá (0,0208)')}],
+ run:v=>{const g=fac(v.i)*fac(v.m)*v.q;return{cap:`${nf(v.q)} × ${v.m.replace(/ \(.*/,'').toLowerCase()} de ${v.i.replace(/ \(.*/,'').toLowerCase()}`,big:nf(g,0)+' g',sub:'medidas niveladas',rows:[['1 xícara',nf(fac(v.i),0)+' g'],['1 colher de sopa',nf(fac(v.i)/16,1)+' g'],['1 colher de chá',nf(fac(v.i)/48,1)+' g']],note:'Valores médios; o peso real muda com o jeito de encher a medida.'}}},
+];
+for(const[k,u]of Object.entries(U))C.push({id:'converter-'+k,cat:'conversoes',g:u.g,n:u.n,s:Object.keys(u.u).slice(0,3).map(x=>x.replace(/ \(.*/,'')).join(', ')+'…',d:u.d,
+ f:[{k:'x',l:'Valor',v:'1'},{k:'a',l:'De',o:Object.keys(u.u),v:u.a},{k:'b',l:'Para',o:Object.keys(u.u),v:u.b}],
+ run:v=>{const base=v.x*u.u[v.a],r=base/u.u[v.b],sh=s=>(/\(([^)]+)\)/.exec(s)||[,s])[1];return{cap:`${nf(v.x,6)} ${sh(v.a)} =`,big:nf(r,r<.01?8:4)+' '+sh(v.b),sub:v.b,rows:Object.keys(u.u).filter(n=>n!==v.a).map(n=>[n,nf(base/u.u[n],6)])}}});
+C.push({id:'converter-temperatura',cat:'conversoes',g:'°C',n:'Temperatura',s:'Celsius, Fahrenheit, Kelvin',d:'Converta temperaturas entre Celsius, Fahrenheit e Kelvin.',
+ f:[{k:'x',l:'Temperatura',v:'25'},{k:'a',l:'De',o:Object.keys(TC)},{k:'b',l:'Para',o:Object.keys(TC),v:'Fahrenheit (°F)'}],
+ run:v=>{const c=TC[v.a][0](v.x),sh=s=>/\(([^)]+)\)/.exec(s)[1];return{cap:`${nf(v.x,2)} ${sh(v.a)} =`,big:nf(TC[v.b][1](c),2)+' '+sh(v.b),sub:v.b,rows:Object.keys(TC).map(n=>[n,nf(TC[n][1](c),2)+' '+sh(n)])}}});
+C.sort((a,b)=>CATS.findIndex(c=>c.id===a.cat)-CATS.findIndex(c=>c.id===b.cat));
+
+/* estado salvo */
+let ST={};try{ST=JSON.parse(localStorage.getItem('contai-v1')||'{}')}catch(e){}
+const save=()=>{try{localStorage.setItem('contai-v1',JSON.stringify(ST))}catch(e){}};
+const catOf=id=>CATS.find(c=>c.id===id);
+const norm=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+
+/* início */
+let filt='todas';
+const PM=document.body.dataset.mode==='path';
+const tile=c=>`<a class="tile" href="${PM?'/'+c.id+'/':'#'+c.id}" style="--c:${catOf(c.cat).c}"><span class="glyph">${c.g}</span><span><b>${esc(c.n)}</b><small>${esc(c.s)}</small></span></a>`;
+const chips=$('#chips');
+chips.innerHTML=[{id:'todas',n:'Todas',c:'var(--ink)'},...CATS].map(c=>`<button class="chip" data-c="${c.id}" aria-pressed="${c.id===filt}" style="--c:${c.c}"><i></i>${esc(c.n)}</button>`).join('');
+chips.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;filt=b.dataset.c;chips.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x===b));drawHome()});
+function drawHome(){const q=norm($('#q').value.trim());const html=CATS.filter(c=>filt==='todas'||c.id===filt).map(cat=>{const list=C.filter(c=>c.cat===cat.id&&(!q||norm(c.n+' '+c.s+' '+c.d).includes(q)));return list.length?`<section class="grp" style="--c:${cat.c}"><h2><i></i>${esc(cat.n)}</h2><p>${esc(cat.d)}</p><div class="grid">${list.map(tile).join('')}</div></section>`:''}).join('');$('#groups').innerHTML=html||`<p class="empty">Nenhuma calculadora encontrada para “${esc($('#q').value)}”.</p>`}
+$('#q').addEventListener('input',drawHome);
+$('#q').addEventListener('keydown',e=>{if(e.key==='Enter'){const a=$('#groups .tile');if(a)location.hash=a.getAttribute('href')}});
+
+/* calculadora */
+let cur=null;
+const form=$('#form');
+function vals(){const v={};for(const f of cur.f){const raw=(ST[cur.id]||{})[f.k]??f.v??(f.o?f.o[0]:'');v[f.k]=f.o||f.t?raw:P(raw)}return v}
+function openCalc(c){cur=c;const cat=catOf(c.cat);const sec=$('#calc');sec.style.setProperty('--c',cat.c);$('#crumb').textContent=cat.n;$('#cg').textContent=c.g;$('#cg').style.color=cat.c;$('#cn').textContent=c.n;$('#cd').textContent=c.d;
+ const sv=ST[c.id]||{};
+ if(c.custom)form.innerHTML=`<div class="kbar"><button type="button" class="back" data-k="sci" aria-pressed="${KS.sci}">Científica</button><button type="button" class="back" data-k="deg">${KS.deg?'Graus (DEG)':'Radianos (RAD)'}</button></div><div class="keys sci"${KS.sci?'':' hidden'}>${SK.map(k=>`<button type="button" class="k fn" data-k="${k[1]}">${k[0]}</button>`).join('')}</div><div class="keys">${BK.map(k=>`<button type="button" class="k${/[÷×−+]/.test(k)?' op':k==='='?' eq':/C|⌫/.test(k)?' fn':''}" data-k="${k}">${k}</button>`).join('')}</div>`;else
+ form.innerHTML=c.f.map(f=>{const val=sv[f.k]??f.v??'';const id='f-'+f.k;let ctl;if(f.o)ctl=`<select id="${id}" data-k="${f.k}">${f.o.map(o=>`<option${o===(val||f.o[0])?' selected':''}>${esc(o)}</option>`).join('')}</select>`;else if(f.t)ctl=`<input id="${id}" data-k="${f.k}" type="${f.t}" value="${esc(val)}">`;else ctl=`<input id="${id}" data-k="${f.k}" inputmode="decimal" value="${esc(val)}">`;return`<label class="fld" for="${id}"><span>${esc(f.l)}</span><div class="inp">${f.p?`<em>${f.p}</em>`:''}${ctl}${f.x?`<em>${esc(f.x)}</em>`:''}</div></label>`}).join('')+`<button type="button" class="back" id="reset" style="justify-self:start">Restaurar valores de exemplo</button>`;
+ $('#regen').hidden=!c.regen;
+ $('#mh').textContent='Mais em '+cat.n;$('#mg').innerHTML=C.filter(x=>x.cat===c.cat&&x!==c).map(tile).join('');
+ sec.hidden=false;sec.scrollTop=0;if(!PM)document.title=c.n+' · Calculadora Prática';compute()}
+/* calculadora comum: avaliador seguro, sem eval */
+const KS={ex:'',sci:false,deg:true,h:[]};
+const SK=[['sin','sin('],['cos','cos('],['tan','tan('],['√','√('],['xʸ','^'],['x²','²'],['log','log('],['ln','ln('],['π','π'],['e','e'],['n!','!'],['%','%']];
+const BK=['C','⌫','(',')','7','8','9','÷','4','5','6','×','1','2','3','−','0',',','=','+'];
+function calcEv(src){const s=src.replace(/×/g,'*').replace(/÷/g,'/').replace(/−/g,'-').replace(/,/g,'.');const T=[];const re=/\s*(\d+\.?\d*|\.\d+|sin|cos|tan|log|ln|√|π|e|[-+*/^()!%²])/y;let m;re.lastIndex=0;while(re.lastIndex<s.length){m=re.exec(s);if(!m)throw 0;T.push(m[1])}let i=0;const pk=()=>T[i],nx=()=>T[i++];const tr=x=>KS.deg?x*Math.PI/180:x;
+ const starts=t=>t!==undefined&&(/^[\d.]/.test(t)||['(','sin','cos','tan','log','ln','√','π','e'].includes(t));
+ const E=()=>{let v=Tm();while(pk()==='+'||pk()==='-'){const o=nx(),w=Tm();v=o==='+'?v+w:v-w}return v};
+ const Tm=()=>{let v=U1();for(;;){if(pk()==='*'||pk()==='/'){const o=nx(),w=U1();v=o==='*'?v*w:v/w}else if(starts(pk()))v*=U1();else return v}};
+ const U1=()=>pk()==='-'?(nx(),-U1()):pk()==='+'?(nx(),U1()):Pw();
+ const Pw=()=>{const b=Po();if(pk()==='^'){nx();return Math.pow(b,U1())}return b};
+ const Po=()=>{let v=Pr();for(;;){const t=pk();if(t==='!'){nx();if(v<0||v>170||v%1)throw 0;let f=1;for(let k=2;k<=v;k++)f*=k;v=f}else if(t==='%'){nx();v/=100}else if(t==='²'){nx();v*=v}else return v}};
+ const F={sin:x=>Math.sin(tr(x)),cos:x=>Math.cos(tr(x)),tan:x=>Math.tan(tr(x)),log:Math.log10,ln:Math.log,'√':Math.sqrt};
+ const Pr=()=>{const t=nx();if(t===undefined)throw 0;if(/^[\d.]/.test(t))return parseFloat(t);if(t==='π')return Math.PI;if(t==='e')return Math.E;if(t==='('){const v=E();if(pk()===')')nx();return v}if(F[t])return F[t](Pr());throw 0};
+ if(!T.length)return 0;const v=E();if(i<T.length)throw 0;return Math.abs(v)<1e-12?0:v}
+const cfmt=x=>Math.abs(x)>=1e15||(x!==0&&Math.abs(x)<1e-9)?x.toExponential(8).replace('.',','):nf(+x.toPrecision(12),10);
+function keyCalc(k){if(k==='sci'){KS.sci=!KS.sci;openCalc(cur);return}if(k==='deg'){KS.deg=!KS.deg;openCalc(cur);return}
+ if(k==='C')KS.ex='';else if(k==='⌫')KS.ex=KS.ex.replace(/(sin\(|cos\(|tan\(|log\(|ln\(|√\(|.)$/,'');else if(k==='='){try{const r=calcEv(KS.ex);if(isFinite(r)){KS.h.unshift([KS.ex,cfmt(r)]);KS.h=KS.h.slice(0,6);KS.ex=String(+r.toPrecision(12)).replace('.',',')}}catch(e){}}else KS.ex+=k;compute()}
+function compute(){if(cur.custom){let r;try{r=calcEv(KS.ex)}catch(e){r=null}const okr=r!==null&&isFinite(r);$('#rcap').textContent=KS.ex||'0';$('#rbig').textContent=okr?cfmt(r):(KS.ex?'…':'0');$('#rsub').textContent=okr||!KS.ex?(KS.deg?'Ângulos em graus':'Ângulos em radianos'):'Continue digitando a conta';$('#rviz').innerHTML='';$('#rrows').innerHTML=KS.h.map(x=>`<tr><td>${esc(x[0])}</td><td>= ${esc(x[1])}</td></tr>`).join('');$('#rnote').textContent=KS.h.length?'Histórico das últimas contas':'';cur.last=okr?{cap:KS.ex,big:cfmt(r)}:null;return}
+ let r=null;try{const v=vals();if(!Object.values(v).some(x=>typeof x==='number'&&!isFinite(x)))r=cur.run(v)}catch(e){r=null}
+ const bad=!r||/NaN|Infinity|undefined/.test(String(r.big));
+ $('#rcap').textContent=bad?'Resultado':r.cap;$('#rbig').textContent=bad?'—':r.big;$('#rsub').textContent=bad?'Preencha os campos com números válidos.':(r.sub||'');
+ let viz='';
+ if(!bad&&r.seg){const p=r.seg.filter(x=>x[1]>0),t=p.reduce((a,x)=>a+x[1],0);viz=`<div class="seg">${p.map(x=>`<i style="width:${x[1]/t*100}%;background:${x[2]}"></i>`).join('')}</div><div class="leg">${p.map(x=>`<span style="--c:${x[2]}">${esc(x[0])} ${nf(x[1]/t*100,0)}%</span>`).join('')}</div>`}
+ if(!bad&&r.meter){const m=r.meter,w=m.max-m.min,pos=Math.min(100,Math.max(0,(m.v-m.min)/w*100));viz=`<div class="meter">${m.b.map((b,i)=>{const f=i?m.b[i-1][0]:m.min;return`<i style="width:${(Math.min(b[0],m.max)-f)/w*100}%;background:${b[2]}"></i>`}).join('')}<b style="left:${pos}%"></b></div><div class="leg">${m.b.map(b=>`<span style="--c:${b[2]}">${esc(b[1])}</span>`).join('')}</div>`}
+ if(!bad&&r.cols){const mx=Math.max(...r.cols.map(c=>c.a+Math.max(0,c.j))),st=Math.ceil(r.cols.length/10);viz=`<div class="cols">${r.cols.map((c,i)=>`<div class="col" title="Ano ${c.l}: ${brl(c.a+c.j)}"><i class="j" style="height:${Math.max(0,c.j)/mx*100}%"></i><i class="a" style="height:${c.a/mx*100}%"></i>${(i+1)%st===0||i===0?`<span>${c.l}</span>`:''}</div>`).join('')}</div><div class="leg">${r.leg.map(l=>`<span style="--c:${l[1]}">${l[0]}</span>`).join('')}<span style="color:var(--lcdm)">anos no eixo</span></div>`}
+ if(!bad&&r.balls)viz=`<div class="balls">${r.balls.map(b=>`<div>${b.map(n=>`<span>${pad(n)}</span>`).join('')}</div>`).join('')}</div>`;
+ $('#rviz').innerHTML=viz;
+ $('#rrows').innerHTML=bad||!r.rows?'':r.rows.map(x=>`<tr><td>${esc(x[0])}</td><td>${esc(x[1])}</td></tr>`).join('');
+ $('#rnote').textContent=bad?'':(r.note||'');cur.last=bad?null:r}
+form.addEventListener('input',e=>{const k=e.target.dataset.k;if(!k)return;(ST[cur.id]=ST[cur.id]||{})[k]=e.target.value;save();compute()});
+form.addEventListener('submit',e=>e.preventDefault());
+form.addEventListener('click',e=>{if(e.target.id==='reset'){delete ST[cur.id];save();openCalc(cur);return}const b=e.target.closest('[data-k]');if(b&&cur.custom&&b.tagName==='BUTTON')keyCalc(b.dataset.k)});
+document.addEventListener('keydown',e=>{if(!cur||!cur.custom||$('#calc').hidden||e.ctrlKey||e.metaKey||e.altKey)return;const M={'*':'×','/':'÷','-':'−','.':',',Enter:'=',Backspace:'⌫',Delete:'C'};const k=M[e.key]||e.key;if(/^[\d,+×÷−()^%!=⌫C]$/.test(k)||k==='⌫'){e.preventDefault();keyCalc(k)}});
+$('#regen').addEventListener('click',compute);
+$('#copy').addEventListener('click',async e=>{const r=cur.last;if(!r)return;const t=[cur.n,r.cap+': '+r.big,r.sub,...(r.balls||[]).map(b=>b.map(pad).join(' - ')),...(r.rows||[]).map(x=>x[0]+': '+x[1])].filter(Boolean).join('\n');const b=e.currentTarget;try{await navigator.clipboard.writeText(t);b.textContent='Copiado!'}catch(err){b.textContent='Não foi possível copiar'}setTimeout(()=>b.textContent='Copiar resultado',1600)});
+$('#back').addEventListener('click',()=>{if(PM)location.href='/';else location.hash='inicio'});
+if(PM){document.querySelector('.feat').href='/calculadora/';document.querySelector('.logo').href='/'}
+
+/* rotas */
+function route(){const id=PM?(document.body.dataset.calc||''):location.hash.slice(1);const c=C.find(x=>x.id===id);if(c)openCalc(c);else{$('#calc').hidden=true;if(!PM)document.title='Calculadora Prática';if(catOf(id)){filt=id;chips.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x.dataset.c===id))}drawHome()}}
+window.addEventListener('hashchange',route);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#calc').hidden){if(PM)location.href='/';else location.hash='inicio'}});
+{const K='cookie-consent',g=()=>{try{return localStorage.getItem(K)}catch(e){return null}};
+ const st=v=>{try{localStorage.setItem(K,v)}catch(e){}$('#ck').hidden=true};
+ if(!g())$('#ck').hidden=false;
+ $('#ckYes').addEventListener('click',()=>st('granted'));$('#ckNo').addEventListener('click',()=>st('denied'));
+ $('#ckOpen').addEventListener('click',e=>{e.preventDefault();$('#ck').hidden=false});}
+route();
+}
+</script>
+<style>:root{--c1:#5f76ff;--c2:#ff7a5c;--c3:#f2c14e;--c4:#6b7385}</style>
+</body>
+</html>
